@@ -1,0 +1,162 @@
+{
+  "@@locale": "ru",
+  "appTitle": "Умная тарелка",
+  "navToday": "Сегодня",
+  "navFoods": "Блюда",
+  "navProfile": "Нормы",
+  "navHistorySync": "История и Sync",
+  "onboardingTitle": "Ваши ориентиры питания",
+  "onboardingSubtitle": "Без диет и взвешивания каждой крошки — укажите параметры, а порции мы посчитаем сами.",
+  "languageLabel": "Язык интерфейса",
+  "sexLabel": "Пол",
+  "sexMale": "Мужской",
+  "sexFemale": "Женский",
+  "ageLabel": "Возраст (лет)",
+  "heightLabel": "Рост (см)",
+  "weightLabel": "Вес (кг)",
+  "activityLabel": "Уровень активности",
+  "activitySedentary": "Сидячий (1.2)",
+  "activityLight": "Легкий (1.375)",
+  "activityModerate": "Умеренный (1.55)",
+  "activityHigh": "Высокий (1.725)",
+  "activityDontKnow": "Не знаю — пройти мини-тест",
+  "quizTitle": "Определение активности",
+  "quizQ1": "1. Как проходит ваш обычный рабочий день?",
+  "quizQ1A0": "Почти весь день за компьютером / сидя",
+  "quizQ1A1": "Периодически встаю, хожу по делам",
+  "quizQ1A2": "Весь день на ногах / физический труд",
+  "quizQ2": "2. Сколько вы ходите пешком в день?",
+  "quizQ2A0": "Мало (до 4 000 шагов)",
+  "quizQ2A1": "Средне (4 000 – 8 000 шагов)",
+  "quizQ2A2": "Много (8 000 – 12 000+ шагов)",
+  "quizQ3": "3. Сколько тренировок или активного спорта в неделю?",
+  "quizQ3A0": "Не тренируюсь",
+  "quizQ3A1": "1–2 раза в неделю",
+  "quizQ3A2": "3–4 раза в неделю",
+  "quizQ3A3": "5 и более раз в неделю",
+  "quizApply": "Применить результат",
+  "quizResultExplanation": "Подобран коэффициент {factor}: {label}",
+  "@quizResultExplanation": {
+    "placeholders": {
+      "factor": { "type": "String" },
+      "label": { "type": "String" }
+    }
+  },
+  "goalLabel": "Режим",
+  "goalMaintain": "Поддержание веса",
+  "goalLose": "Плавное снижение (-12%)",
+  "goalGain": "Плавный набор (+10%)",
+  "dailyTargetsTitle": "Расчетные дневные нормы",
+  "bmrTdeeInfo": "Базовый обмен (BMR): {bmr} ккал • Поддержание (TDEE): {tdee} ккал",
+  "@bmrTdeeInfo": {
+    "placeholders": {
+      "bmr": { "type": "int" },
+      "tdee": { "type": "int" }
+    }
+  },
+  "saveProfileBtn": "Сохранить и перейти к рациону",
+  "kcalUnit": "ккал",
+  "gramsShort": "г",
+  "proteinShort": "Белки",
+  "fatShort": "Жиры",
+  "carbsShort": "Углеводы",
+  "sugarLabel": "Сахар",
+  "saltLabel": "Соль",
+  "eatenLabel": "Съедено",
+  "plannedLabel": "План дня",
+  "remainingLabel": "Осталось",
+  "overLimitLabel": "Сверх нормы",
+  "saltingLevelLabel": "Досаливание готовки",
+  "saltingNone": "Не солю",
+  "saltingLight": "Слабо",
+  "saltingMedium": "Средне",
+  "saltingHeavy": "Щедро",
+  "addSaltPinchBtn": "+ щепотка соли",
+  "pinchesCount": "Щепоток: {count}",
+  "@pinchesCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "slotBreakfast": "Завтрак",
+  "slotLunch": "Обед",
+  "slotDinner": "Ужин",
+  "slotSnacks": "Напитки и перекусы",
+  "addDishBtn": "Добавить",
+  "emptySlotHint": "Выберите, что планируете съесть — мы рассчитаем порцию",
+  "modeAuto": "Авторасчет",
+  "modeAnchor": "Якорь",
+  "modeManual": "Вручную",
+  "portionSheetTitle": "Настройка порции",
+  "resetToAutoBtn": "Вернуть авторасчет",
+  "pinAsAnchorToggle": "Зафиксировать как якорь (вычесть из бюджета дня)",
+  "sugarTspLabel": "Сахар в напиток / блюдо (ч.л.)",
+  "sugarHeapedToggle": "Ложки с горкой (7 г вместо 5 г)",
+  "markEatenToggle": "Уже съедено",
+  "deleteEntryBtn": "Убрать из приема пищи",
+  "pickerTitle": "Добавить в прием пищи",
+  "searchHint": "Поиск блюда...",
+  "allCategories": "Все",
+  "quickAddBtn": "+ Свое за 5 сек",
+  "compositeAddBtn": "+ Кастрюля (рецепт)",
+  "quickAddTitle": "Быстрое добавление блюда",
+  "quickAddSubtitle": "Укажите только название и категорию — средние КБЖУ, соль и сахар подставятся автоматически.",
+  "dishNameLabel": "Название блюда",
+  "categoryLabel": "Категория",
+  "customizeMacrosToggle": "Уточнить КБЖУ на 100 г (необязательно)",
+  "aiEstimateBtn": "Оценить через локальную ИИ",
+  "aiPromptHint": "Опишите состав (напр. домашняя шаурма с курицей без майонеза)",
+  "saveDishBtn": "Сохранить в базу",
+  "compositeTitle": "Конструктор составного блюда",
+  "compositeSubtitle": "Соберите кастрюлю супа или второе блюдо из ингредиентов — КБЖУ на 100 г посчитаются автоматически.",
+  "addIngredientBtn": "+ Добавить ингредиент",
+  "waterOrBrothGrams": "Вода / бульон (г)",
+  "cookingYieldFactor": "Уварка / ужарка (итоговый вес г)",
+  "historyTitle": "Сводка за 7 дней",
+  "syncSectionTitle": "Синхронизация и локальная ИИ",
+  "syncOfflineDesc": "Приложение работает полностью оффлайн. При желании подключите свой Node.js сервер для синхронизации и управления через локальную ИИ (MCP).",
+  "serverUrlLabel": "URL сервера (напр. http://192.168.1.10:3000)",
+  "apiTokenLabel": "API-токен / ключ",
+  "syncNowBtn": "Синхронизировать сейчас",
+  "syncStatusPending": "Ожидает отправки: {count}",
+  "@syncStatusPending": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "syncStatusSynced": "Все данные синхронизированы",
+  "syncSuccessMsg": "Синхронизация успешно завершена",
+  "syncErrorMsg": "Ошибка синхронизации: {error}",
+  "@syncErrorMsg": {
+    "placeholders": {
+      "error": { "type": "String" }
+    }
+  },
+  "loadDemoDayBtn": "Заполнить пример рациона на день",
+  "mealRatiosTitle": "Распределение калорий по приемам пищи",
+  "editDishTitle": "Редактировать блюдо",
+  "defaultPortionLabel": "Стандартная порция (г)",
+  "autoSyncToggle": "Автосинхронизация в фоне",
+  "backupSectionTitle": "Локальный бэкап (JSON)",
+  "backupSectionDesc": "Сохраните копию всей базы в файл или буфер обмена без подключения сервера.",
+  "exportJsonBtn": "Экспорт JSON",
+  "importJsonBtn": "Импорт JSON",
+  "backupExportedMsg": "Бэкап скопирован в буфер и сохранен: {fileName}",
+  "@backupExportedMsg": {
+    "placeholders": {
+      "fileName": { "type": "String" }
+    }
+  },
+  "backupImportedMsg": "Бэкап успешно импортирован",
+  "importPasteHint": "Вставьте JSON бэкапа или выберите сохраненный файл ниже",
+  "pasteFromClipboardBtn": "Вставить из буфера",
+  "applyImportBtn": "Восстановить данные",
+  "days7": "7 дней",
+  "days30": "30 дней",
+  "periodAveragesTitle": "Среднее за период ({count} дн.)",
+  "@periodAveragesTitle": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  }
+}

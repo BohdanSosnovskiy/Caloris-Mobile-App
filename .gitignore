@@ -1,0 +1,66 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*.iml
+*.ipr
+*.iws
+
+# Environment, Secrets & Local Databases / Backups
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.db
+smart_plate_backup_*.json
+
+# Logs & Coverage
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+flutter_*.log
+coverage/
+
+# Node.js / TypeScript (backend & mcp-server)
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Flutter / Dart build & tool caches
+mobile/build/
+mobile/.dart_tool/
+mobile/.packages
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+
+# Android build artifacts
+mobile/android/.gradle/
+mobile/android/captures/
+mobile/android/local.properties
+mobile/android/key.properties
+*.jks
+*.keystore
+
+# iOS & macOS CocoaPods / Xcode build artifacts
+mobile/ios/Pods/
+mobile/ios/.symlinks/
+mobile/ios/Flutter/Flutter.framework
+mobile/ios/Flutter/Flutter.podspec
+mobile/ios/Flutter/Generated.xcconfig
+mobile/ios/Flutter/flutter_export_environment.sh
+mobile/ios/Flutter/ephemeral/
+mobile/ios/Runner/GeneratedPluginRegistrant.*
+mobile/macos/Pods/
+mobile/macos/Flutter/ephemeral/
+mobile/macos/Flutter/GeneratedPluginRegistrant.swift
+DerivedData/
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout

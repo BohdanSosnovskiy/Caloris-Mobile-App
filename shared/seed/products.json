@@ -1,0 +1,248 @@
+{
+  "version": 1,
+  "supportedLocales": ["ru", "en"],
+  "products": [
+    {
+      "id": "seed_drink_coffee_milk_50_50",
+      "names": { "ru": "Кофе с молоком (50/50)", "en": "Coffee with milk (50/50)" },
+      "category": "drink",
+      "role": "drink",
+      "per100g": { "kcal": 26, "protein": 1.4, "fat": 1.2, "carbs": 2.4, "sugar": 2.4, "salt": 0.04 },
+      "unit": { "labels": { "ru": "чашка", "en": "cup" }, "grams": 250 },
+      "boundsGrams": [150, 500],
+      "isAnchorDefault": true,
+      "supportsSugarTsp": true
+    },
+    {
+      "id": "seed_drink_tea",
+      "names": { "ru": "Чай черный/зеленый", "en": "Black/Green tea" },
+      "category": "drink",
+      "role": "drink",
+      "per100g": { "kcal": 0, "protein": 0, "fat": 0, "carbs": 0, "sugar": 0, "salt": 0 },
+      "unit": { "labels": { "ru": "кружка", "en": "mug" }, "grams": 400 },
+      "boundsGrams": [200, 600],
+      "isAnchorDefault": true,
+      "supportsSugarTsp": true
+    },
+    {
+      "id": "seed_garnish_pasta",
+      "names": { "ru": "Макароны отварные", "en": "Boiled pasta" },
+      "category": "garnish",
+      "role": "carb",
+      "per100g": { "kcal": 140, "protein": 4.8, "fat": 1.0, "carbs": 28.0, "sugar": 0.6, "salt": 0.04 },
+      "unit": { "labels": { "ru": "порция", "en": "serving" }, "grams": 200 },
+      "boundsGrams": [80, 350],
+      "isAnchorDefault": false,
+      "supportsSugarTsp": false
+    },
+    {
+      "id": "seed_garnish_potato_fried",
+      "names": { "ru": "Картошка жареная", "en": "Pan-fried potatoes" },
+      "category": "garnish",
+      "role": "carb",
+      "per100g": { "kcal": 190, "protein": 2.8, "fat": 9.5, "carbs": 23.5, "sugar": 0.8, "salt": 0.08 },
+      "unit": { "labels": { "ru": "порция", "en": "serving" }, "grams": 200 },
+      "boundsGrams": [80, 320],
+      "isAnchorDefault": false,
+      "supportsSugarTsp": false
+    },
+    {
+      "id": "seed_garnish_potato_mashed",
+      "names": { "ru": "Картофельное пюре", "en": "Mashed potatoes" },
+      "category": "garnish",
+      "role": "carb",
+      "per100g": { "kcal": 105, "protein": 2.2, "fat": 3.8, "carbs": 15.5, "sugar": 1.2, "salt": 0.08 },
+      "unit": { "labels": { "ru": "порция", "en": "serving" }, "grams": 220 },
+      "boundsGrams": [100, 350],
+      "isAnchorDefault": false,
+      "supportsSugarTsp": false
+    },
+    {
+      "id": "seed_garnish_potato_stewed",
+      "names": { "ru": "Картошка тушеная", "en": "Stewed potatoes" },
+      "category": "garnish",
+      "role": "carb",
+      "per100g": { "kcal": 95, "protein": 2.1, "fat": 3.0, "carbs": 15.0, "sugar": 1.0, "salt": 0.08 },
+      "unit": { "labels": { "ru": "порция", "en": "serving" }, "grams": 250 },
+      "boundsGrams": [100, 380],
+      "isAnchorDefault": false,
+      "supportsSugarTsp": false
+    },
+    {
+      "id": "seed_garnish_rice",
+      "names": { "ru": "Рис отварной", "en": "Boiled rice" },
+      "category": "garnish",
+      "role": "carb",
+      "per100g": { "kcal": 130, "protein": 2.7, "fat": 0.3, "carbs": 28.2, "sugar": 0.1, "salt": 0.02 },
+      "unit": { "labels": { "ru": "порция", "en": "serving" }, "grams": 200 },
+      "boundsGrams": [80, 350],
+      "isAnchorDefault": false,
+      "supportsSugarTsp": false
+    },
+    {
+      "id": "seed_garnish_buckwheat",
+      "names": { "ru": "Гречка отварная", "en": "Boiled buckwheat" },
+      "category": "porridge",
+      "role": "carb",
+      "per100g": { "kcal": 110, "protein": 4.2, "fat": 1.1, "carbs": 21.3, "sugar": 0.4, "salt": 0.03 },
+      "unit": { "labels": { "ru": "порция", "en": "serving" }, "grams": 200 },
+      "boundsGrams": [80, 350],
+      "isAnchorDefault": false,
+      "supportsSugarTsp": false
+    },
+    {
+      "id": "seed_garnish_oatmeal",
+      "names": { "ru": "Овсяная каша на воде/молоке", "en": "Oatmeal porridge" },
+      "category": "porridge",
+      "role": "carb",
+      "per100g": { "kcal": 102, "protein": 3.2, "fat": 2.2, "carbs": 17.4, "sugar": 1.8, "salt": 0.05 },
+      "unit": { "labels": { "ru": "тарелка", "en": "bowl" }, "grams": 250 },
+      "boundsGrams": [120, 380],
+      "isAnchorDefault": false,
+      "supportsSugarTsp": true
+    },
+    {
+      "id": "seed_egg_fried",
+      "names": { "ru": "Яйца жареные (яичница)", "en": "Fried eggs" },
+      "category": "eggs",
+      "role": "protein",
+      "per100g": { "kcal": 195, "protein": 13.0, "fat": 15.0, "carbs": 1.0, "sugar": 0.4, "salt": 0.30 },
+      "unit": { "labels": { "ru": "1 яйцо", "en": "1 egg" }, "grams": 55 },
+      "boundsGrams": [55, 220],
+      "isAnchorDefault": false,
+      "supportsSugarTsp": false
+    },
+    {
+      "id": "seed_egg_boiled",
+      "names": { "ru": "Яйца вареные", "en": "Boiled eggs" },
+      "category": "eggs",
+      "role": "protein",
+      "per100g": { "kcal": 155, "protein": 12.6, "fat": 10.6, "carbs": 1.1, "sugar": 0.4, "salt": 0.30 },
+      "unit": { "labels": { "ru": "1 яйцо", "en": "1 egg" }, "grams": 55 },
+      "boundsGrams": [55, 220],
+      "isAnchorDefault": false,
+      "supportsSugarTsp": false
+    },
+    {
+      "id": "seed_addon_salami",
+      "names": { "ru": "Колбаса салями", "en": "Salami sausage" },
+      "category": "addon",
+      "role": "addon",
+      "per100g": { "kcal": 420, "protein": 20.0, "fat": 37.0, "carbs": 2.0, "sugar": 1.0, "salt": 3.60 },
+      "unit": { "labels": { "ru": "3 ломтика", "en": "3 slices" }, "grams": 30 },
+      "boundsGrams": [15, 60],
+      "isAnchorDefault": true,
+      "supportsSugarTsp": false
+    },
+    {
+      "id": "seed_addon_bread",
+      "names": { "ru": "Хлеб пшеничный/ржаной", "en": "Bread slice" },
+      "category": "bakery",
+      "role": "addon",
+      "per100g": { "kcal": 240, "protein": 7.5, "fat": 1.5, "carbs": 48.5, "sugar": 2.5, "salt": 1.15 },
+      "unit": { "labels": { "ru": "ломтик", "en": "slice" }, "grams": 35 },
+      "boundsGrams": [25, 120],
+      "isAnchorDefault": true,
+      "supportsSugarTsp": false
+    },
+    {
+      "id": "seed_soup_borscht",
+      "names": { "ru": "Борщ", "en": "Borscht" },
+      "category": "soup",
+      "role": "soup",
+      "per100g": { "kcal": 58, "protein": 2.8, "fat": 2.5, "carbs": 6.2, "sugar": 1.8, "salt": 0.35 },
+      "unit": { "labels": { "ru": "тарелка", "en": "bowl" }, "grams": 350 },
+      "boundsGrams": [250, 450],
+      "isAnchorDefault": false,
+      "supportsSugarTsp": false
+    },
+    {
+      "id": "seed_soup_rassolnik",
+      "names": { "ru": "Рассольник", "en": "Rassolnik soup" },
+      "category": "soup",
+      "role": "soup",
+      "per100g": { "kcal": 52, "protein": 2.4, "fat": 2.1, "carbs": 5.8, "sugar": 0.9, "salt": 0.70 },
+      "unit": { "labels": { "ru": "тарелка", "en": "bowl" }, "grams": 350 },
+      "boundsGrams": [250, 450],
+      "isAnchorDefault": false,
+      "supportsSugarTsp": false
+    },
+    {
+      "id": "seed_soup_pea",
+      "names": { "ru": "Суп гороховый", "en": "Pea soup" },
+      "category": "soup",
+      "role": "soup",
+      "per100g": { "kcal": 66, "protein": 4.2, "fat": 2.2, "carbs": 7.8, "sugar": 1.0, "salt": 0.40 },
+      "unit": { "labels": { "ru": "тарелка", "en": "bowl" }, "grams": 350 },
+      "boundsGrams": [250, 450],
+      "isAnchorDefault": false,
+      "supportsSugarTsp": false
+    },
+    {
+      "id": "seed_soup_rice",
+      "names": { "ru": "Суп рисовый", "en": "Rice soup" },
+      "category": "soup",
+      "role": "soup",
+      "per100g": { "kcal": 55, "protein": 2.5, "fat": 2.0, "carbs": 6.8, "sugar": 0.6, "salt": 0.35 },
+      "unit": { "labels": { "ru": "тарелка", "en": "bowl" }, "grams": 350 },
+      "boundsGrams": [250, 450],
+      "isAnchorDefault": false,
+      "supportsSugarTsp": false
+    },
+    {
+      "id": "seed_soup_buckwheat",
+      "names": { "ru": "Суп гречневый", "en": "Buckwheat soup" },
+      "category": "soup",
+      "role": "soup",
+      "per100g": { "kcal": 54, "protein": 2.7, "fat": 2.0, "carbs": 6.3, "sugar": 0.6, "salt": 0.35 },
+      "unit": { "labels": { "ru": "тарелка", "en": "bowl" }, "grams": 350 },
+      "boundsGrams": [250, 450],
+      "isAnchorDefault": false,
+      "supportsSugarTsp": false
+    },
+    {
+      "id": "seed_meat_chicken_pan",
+      "names": { "ru": "Курица жареная на сковороде", "en": "Pan-fried chicken" },
+      "category": "meat",
+      "role": "protein",
+      "per100g": { "kcal": 215, "protein": 23.0, "fat": 13.0, "carbs": 1.0, "sugar": 0.2, "salt": 0.18 },
+      "unit": { "labels": { "ru": "порция", "en": "serving" }, "grams": 150 },
+      "boundsGrams": [80, 260],
+      "isAnchorDefault": false,
+      "supportsSugarTsp": false
+    },
+    {
+      "id": "seed_meat_chicken_airfryer",
+      "names": { "ru": "Курица в аэрогриле", "en": "Air-fried chicken" },
+      "category": "meat",
+      "role": "protein",
+      "per100g": { "kcal": 165, "protein": 26.0, "fat": 6.5, "carbs": 0.5, "sugar": 0.1, "salt": 0.18 },
+      "unit": { "labels": { "ru": "порция", "en": "serving" }, "grams": 160 },
+      "boundsGrams": [80, 280],
+      "isAnchorDefault": false,
+      "supportsSugarTsp": false
+    },
+    {
+      "id": "seed_meat_chicken_oven",
+      "names": { "ru": "Курица в духовке", "en": "Oven-baked chicken" },
+      "category": "meat",
+      "role": "protein",
+      "per100g": { "kcal": 190, "protein": 24.5, "fat": 9.8, "carbs": 0.5, "sugar": 0.1, "salt": 0.18 },
+      "unit": { "labels": { "ru": "порция", "en": "serving" }, "grams": 160 },
+      "boundsGrams": [80, 280],
+      "isAnchorDefault": false,
+      "supportsSugarTsp": false
+    },
+    {
+      "id": "seed_meat_chicken_bbq",
+      "names": { "ru": "Курица на костре (шашлык)", "en": "Grilled chicken (BBQ)" },
+      "category": "meat",
+      "role": "protein",
+      "per100g": { "kcal": 185, "protein": 24.0, "fat": 9.2, "carbs": 1.2, "sugar": 0.4, "salt": 0.65 },
+      "unit": { "labels": { "ru": "порция", "en": "serving" }, "grams": 180 },
+      "boundsGrams": [100, 300],
+      "isAnchorDefault": false,
+      "supportsSugarTsp": false
+    }
+  ]
+}
